@@ -34,7 +34,7 @@ Windows 上把下面命令里的 `python3` 换成 `python`。
 
 ## 安装
 
-告诉你的 agent，安装 https://github.comr-Python-in-China/oierdb-unofficial-skill
+告诉你的 agent，安装 https://github.com/Mr-Python-in-China/oierdb-unofficial-skill
 
 或者，如果你的机器上装了 skills CLI，可以手动从仓库装：
 
